@@ -1,0 +1,154 @@
+.hidden-div {
+    display: none;
+}
+
+/*--------- Works on Firefox------------- */
+* {
+	scrollbar-width: thin;
+    scrollbar-color: #170d58 #c90;
+}
+
+/* Works on Chrome, Edge, and Safari */
+*::-webkit-scrollbar {
+  width: 12px;
+}
+
+*::-webkit-scrollbar-track {
+  background: #c90;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: #00189d;
+  border-radius: 20px;
+  border: 3px solid #c90;
+}
+/*---------------scrollbar------*/
+
+.circle__wrapper {
+    /* top: 0%; */
+    left: 50%;
+    width: 500px;
+    height: auto;
+    margin-left: -250px;
+    margin-top: 0px;
+    background: #ffffff;
+    /* border-radius: 5px; */
+    display: table;
+    position: fixed;
+}
+
+.circle__content {
+	display: block;
+    position: relative;
+    padding: 1rem;
+    text-align: center;
+    /*overflow-y: scroll;
+    height: 100vh;*/
+}
+
+hr.line {
+    width: 100%;
+	border-bottom: 1px solid rgba(0,0,0,0.1);
+    margin: 35px 0;
+    clear: both;
+    position: relative;
+}
+.welcome-modal-header {
+    position: relative;
+    top: 10px;
+    text-align: center;
+    margin-left: 10px;
+}
+.welcome-modal-footer {
+    text-align: center;
+    bottom: 10px;
+    position: absolute;
+    width: 100%;
+    left: 0;
+    right: 0;
+}
+.welcome-modal-title {
+	font-size: 26px;
+    text-transform: uppercase;
+    margin: 10px;
+    line-height: 33px;
+    color: #00217c;
+    font-weight: normal;
+
+}
+
+.welcome-modal-tag {
+    font-size: 16px;
+    color: #4267cc;
+    font-weight: normal;
+	margin-bottom:20px;
+}
+
+.welcome-modal-message {
+    font-size: 22px;
+    color: #001485;
+    font-weight: normal;
+}
+
+.welcome-modal {
+	top:0;
+	display:none;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    z-index: 99999999999999999;
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: center;
+    opacity: 1;
+   /* background: rgba(45, 86, 198, .90);*/
+    background: #5b5b5be6;
+}
+
+
+.welcome-modal-yes-button {
+	top: 9px;
+    position: absolute;
+    right: 10px;
+    color: red;
+    font-size: 20px;
+   /* border: 1px solid #babcbf;*/
+    cursor: pointer;
+    padding: 2px 9px;
+    border-radius: 7px;
+}
+
+.welcome-modal-no-button {
+	border: none;
+    background: #00307c;
+    color: #ffffff;
+    padding: 10px 26px;
+    font-size: 16px;
+    border-radius: 30px;
+    font-weight: normal;
+    margin: 10px 0 0 10px;
+    cursor: pointer;
+    display: inline-block;
+
+}
+
+
+
+@media screen and (min-width: 0px) and (max-width: 767px) {
+	input.welcome-modal-yes-button,
+	input.welcome-modal-no-button {
+		padding: 6px 9px!important;
+		font-size: 23px!important;
+		width: 80px!important;
+	}
+	
+	.welcome-modal-tag {
+		font-size: 16px;
+		line-height: 40px;
+	}
+   .welcome-modal {
+        background-attachment: fixed;
+        background-position: center;
+    }
+}

@@ -1,0 +1,112 @@
+A {
+	TEXT-DECORATION: underline
+}
+
+A:Link {
+	COLOR: #0033ff
+}
+A:Active {
+	COLOR: #fff
+}
+A:visited {
+	COLOR: #0033ff
+}
+A:hover {
+	RIGHT: 0px; COLOR: #ff5a00; POSITION: relative; TOP: 1px
+}
+
+INPUT {
+	BORDER-RIGHT: #b2c2d7 1px solid; BORDER-TOP: #b2c2d7 1px solid; FONT-SIZE: 9pt; BORDER-LEFT: #b2c2d7 1px solid; COLOR: #000099; BORDER-BOTTOM: #b2c2d7 1px solid; HEIGHT: 18px; BACKGROUND-COLOR: #EFEFEF
+}
+
+INPUT:hover {
+    color: #FF5A00;
+    font-family: serif;
+	background-color:#999999
+    font-size: 11px;
+    text-decoration: none;
+}
+.button {
+	/*border : solid 1px #93246f;*/
+	border:0;
+	background: #3ec2f2;
+	color : #ffffff;
+	font-weight : normal;
+	font-size : 12px;
+	font-weight:bold;
+	HEIGHT: 20px;
+	width:80;
+}
+
+BODY {
+	/* SCROLLBAR-BASE-COLOR: #000099;
+	SCROLLBAR-ARROW-COLOR: #FAFAE6; 
+	background-color: #FAFAE6;*/
+    background-color:#ffffff;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+/* main table row color  white*/
+.TableRow {
+	background-color: #FFFFFF;  /* alt row color 1 */
+}
+
+/* main table alternate row color gray */
+.TableAltRow {
+	background-color: #F5F5F5; /* alt row color 2 */	
+}
+
+/* main table highlight color Pink*/
+.TableHighlightRow {
+	background-color: #FFCCFF; /* highlight color */
+}
+/* Project */
+
+
+
+
+.main_table_home1
+ {
+	TEXT-DECORATION: none; background-color:#ccc;
+}
+
+.table_data {
+		FONT-SIZE: 14px; FONT-FAMILY: serif; color:#000000; TEXT-DECORATION: none
+}
+
+.table_branch_data {
+		FONT-SIZE: 12px; FONT-FAMILY: serif; color:#000000; text-align:justify; TEXT-DECORATION: none
+		
+}
+
+.table_data_heading_td,
+.page-title-heading{
+	background: #dcdcdc;
+	font-size: 20px;
+	text-decoration: none;
+	color: #4a4a4a;
+	text-transform: uppercase;
+	font-weight: 600;
+	padding: 16px;
+	text-align: center;
+}
+
+.table_data_highlight_text {
+		height:20; FONT-SIZE: 14px; Font-weight:bold; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; color:#9400d3; TEXT-DECORATION: none}
+.table_data_highlight_text1 {
+		height:20; FONT-SIZE: 12px; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; color:#000099; TEXT-DECORATION: none}
+
+.back_button{FONT-SIZE: 14px; COLOR: #006600; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; TEXT-DECORATION: none
+}
+
+
+.last_update_text {
+		FONT-SIZE: 10px; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; color:#000000; TEXT-DECORATION: none
+}
+
+
+.bangla {
+font-family: kalpurush!important;
+}

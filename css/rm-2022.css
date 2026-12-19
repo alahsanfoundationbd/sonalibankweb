@@ -1,0 +1,74 @@
+#SonaliRamadan{
+    width: 100%;
+    position: relative;
+}
+
+#iftarSehriTimeCount {
+    display: block;
+    position: relative;
+    width: 100%;
+    background: #ddd;
+    height: 150px;
+    color: #010101;
+    border-radius: 4px;
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.rm_city{
+    color:#010101;
+}
+
+#iftarSehriTimeCount > div {
+    width: 31%;
+    float: left;
+    margin: 2px;
+    background: #fff;
+    text-align: center;
+    border: 1px solid white;
+    justify-content: center;
+    border-radius: 11px;
+}
+
+#iftarSehriTimeCount > div.rm_ifseh {
+    width: 98%;
+    display: inline-flex;
+}
+
+#iftarSehriTimeCount > div.rm_ifseh>span.rm_no {
+    color: #fff;
+    background: #00189d;
+    margin-right: 25px;
+    padding: 10px;
+    border-radius: 50%;
+}
+
+#iftarSehriTimeCount>div:nth-child(1) >span{
+    display:none!important;
+}
+
+#iftarSehriTimeCount > div >span>.smalltext{
+  font-size:14px;
+}
+
+#iftarSehriTimeCount > div >span{
+  display:inline;
+}
+
+#iftarSehriTimeCount > div >span.red{
+  color:red;
+}
+
+#TomorrowiftarSehri{
+  width: 100%;
+}
+
+.ifter,
+.sehri{
+    display: flex;
+    background: #ddd;
+    margin-bottom: 5px;
+    text-align: center;
+    justify-content: center;
+    border-radius:4px
+}

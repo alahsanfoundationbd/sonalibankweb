@@ -1,0 +1,213 @@
+.banner {
+	background:#4557FD; FONT-SIZE: 14px; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; color:#ffffff; TEXT-DECORATION: none
+}
+.banner_title {
+	FONT-WEIGHT: bold;FONT-SIZE: 25px; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; color:#ffffff; TEXT-DECORATION: none
+}
+
+table {
+  border: 0px solid #000000;
+  border-collapse: collapse;
+}
+table td, table th {
+  border: 1px solid #AAAAAA;
+  padding: 3px 4px;
+}
+table tbody td {
+  font-size: 14px;
+}
+table thead {
+  background: #E1F5FF;
+}
+table thead th {
+  font-weight: normal;
+  text-align: center;
+}
+table tfoot {
+  font-weight: bold;
+}
+	
+.news {
+    background: #ffffff;
+    font-size: 12px;
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+    text-align: justify;
+    text-decoration: none;
+    border: none!important;
+}
+
+.newsbox {
+    border-right: 1px solid #ddd;
+    border-left: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+    border-top: none;
+}
+
+A.news_text:visited {
+	FONT-SIZE: 14px; font-family: kalpurush; color:#000099; text-align:justify; TEXT-DECORATION: none
+}
+A.news_text:Link {
+	FONT-SIZE:14px; font-family: kalpurush; color:#000099; text-align:justify; TEXT-DECORATION: none
+}
+A.news_text:Active {
+	FONT-SIZE: 14px; font-family: kalpurush; color:#6c6c6c; text-align:justify; TEXT-DECORATION: none
+}
+A.news_text:hover {
+	FONT-SIZE: 14px; font-family: kalpurush; color:#0D9AC8; text-align:justify TEXT-DECORATION: none
+}
+
+.left_menu {
+	BACKGROUND: #EFEFEF; FONT-SIZE: 12px; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; color:#fff; TEXT-DECORATION: none;
+	BORDER-RIGHT: 1px solid rgb(234, 234, 234);
+BORDER-LEFT: 1px solid rgb(234, 234, 234);
+BORDER-BOTTOM: 1px solid rgb(234, 234, 234);
+}
+
+A.left_menu_text:visited {
+	FONT-SIZE: 12px; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; color:#000099; TEXT-DECORATION: none
+}
+A.left_menu_text:Link {
+	FONT-SIZE: 12px; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; color:#000099; TEXT-DECORATION: none
+}
+
+A.left_menu_text:hover {
+	FONT-SIZE: 12px; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; color:#0D9AC8; TEXT-DECORATION: none
+}
+
+A.left_menu_text:Active {
+	FONT-SIZE: 12px; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; color:#fff; TEXT-DECORATION: none
+}
+
+A.menu_Active:visited {
+	FONT-SIZE: 13px; font-weight:bold; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; color:#fff; TEXT-DECORATION: none
+}
+
+
+.currency {
+	BACKGROUND: #EFEFEF; BORDER-RIGHT: #EAEAEA 1px solid; BORDER-LEFT: #EAEAEA 1px solid; BORDER-BOTTOM: #EAEAEA 1px solid; FONT-SIZE: 12px; COLOR: #F76905; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; TEXT-DECORATION: none
+}
+A.currency_text:visited{
+	FONT-SIZE: 12px; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; color:#F76905; text-align:justify; TEXT-DECORATION: none
+}
+A.currency_text:link{
+	FONT-SIZE: 12px; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; color:#F76905; text-align:justify; TEXT-DECORATION: none
+}
+A.currency_text:Active{
+	FONT-SIZE: 12px; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; color:#F76905; text-align:justify; TEXT-DECORATION: none
+}
+A.currency_text:hover{
+	FONT-WEIGHT: bold;FONT-SIZE: 12px; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; color:#20A1CB; text-align:justify TEXT-DECORATION: none
+}
+
+.currency_head{FONT-SIZE: 12px; COLOR: #333; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; TEXT-DECORATION: none
+}
+
+.currency_text{FONT-SIZE: 12px; COLOR: #F76905; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; TEXT-DECORATION: none
+}
+
+
+.bottom_menu {
+	FONT-SIZE: 12px; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; color:#fff; TEXT-DECORATION: none
+}
+A.bottom_menu:visited {
+	FONT-SIZE: 12px; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; color:#20A1CB; TEXT-DECORATION: none
+}
+A.bottom_menu:Link {
+	FONT-SIZE: 12px; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; color:#20A1CB; TEXT-DECORATION: none
+}
+
+A.bottom_menu:hover {
+	FONT-SIZE: 12px; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; color:#0055EA; TEXT-DECORATION: none
+}
+
+A.bottom_menu:Active {
+	FONT-SIZE: 12px; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; color:#fff; TEXT-DECORATION: none
+}
+
+
+.address {
+	background:#222222;FONT-SIZE: 11px; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; color:#20A1CB; TEXT-DECORATION: none
+}
+
+.copyright {
+	FONT-SIZE: 12px; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; color:#000000; TEXT-DECORATION: none}
+
+.owner_message {
+FONT-SIZE: 12px; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; color:#6600cc; TEXT-DECORATION: none}
+
+
+.div_left_short_table {
+	height:5px;
+	width:140px}
+	
+.back_button{FONT-SIZE: 14px; COLOR: #006600; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; TEXT-DECORATION: none
+}
+
+
+
+.table_data {
+		FONT-SIZE: 12px; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; color:#000000; text-align:justify; TEXT-DECORATION: none
+}
+
+.table_data_highlight_text {
+		height:20; FONT-SIZE: 13px; Font-weight:bold; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; color:#9400d3; TEXT-DECORATION: none}
+
+.main_table_home
+ {
+	BORDER-RIGHT: #6600cc 1px solid; BORDER-TOP: #6600cc 1px solid; BORDER-LEFT: #6600cc 1px solid; BORDER-BOTTOM: #6600cc 1px solid; TEXT-DECORATION: none; background-color:#a4a4a4
+}
+
+#lmenu > ul{
+	list-style-type: none;
+	margin: 0;
+	padding: 0 7px;
+}
+
+#lmenu > ul > li {
+	width: 100%;
+	background: url(../images/white_arrow.gif) no-repeat scroll left top transparent;
+	padding: 0px 0 0px 15px;
+	list-style: none;
+	margin: 8px 0 8px 0;
+	text-align: left;
+}
+
+#lmenu > ul > li > a {
+    text-decoration: none;
+    padding: 0px 10px;
+    color: #3F51B5;
+}
+
+.left_menu_box_top {
+    background: linear-gradient(to right, #F7D11D, #211653);
+    text-align: center;
+    text-shadow: 0px 1px 1px #6b6b6b;
+    width: 100%;
+}
+
+.left_menu_box_top h2{
+
+	color:#fff;
+	font-size:13px;
+	font-weight:bold;
+	font-family:Verdana,Arial,Helvetica,sans-serif;
+	height:23px;
+	padding:6px 0 0 0px;
+
+}
+
+.left_menu_box_top.bangla h2{
+	font-size:15px;
+}
+
+.left_menu_box_top .menu-item.bangla{
+	font-size:15px;
+}
+
+.footer_link li{
+	background:url("../images/white_arrow.gif") no-repeat scroll left top transparent;
+	padding:0px 0 0 20px;
+	list-style:none;
+	margin-top:5px;
+
+}
